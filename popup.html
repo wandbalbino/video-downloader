@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Media Downloader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v12" />
+            <path d="m7 10 5 5 5-5" />
+            <path d="M5 20h14" />
+          </svg>
+        </div>
+        <div>
+          <h1>Media Downloader</h1>
+          <span class="subtitle">IG • X • YouTube • Atalho: <kbd>Alt+Shift+D</kbd></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="status-card" id="statusCard">
+      <div class="status-dot" id="statusDot"></div>
+      <div class="status-body">
+        <div class="status-top">
+          <div class="status-title" id="statusTitle">Verificando aba atual...</div>
+          <span class="platform-badge" id="platformBadge" hidden></span>
+        </div>
+        <div class="status-meta" id="statusMeta">Abra Instagram, X.com ou YouTube.</div>
+      </div>
+    </section>
+
+    <div class="format-row" id="formatRow" hidden>
+      <label for="formatSelect">Formato / Qualidade</label>
+      <select id="formatSelect"></select>
+    </div>
+
+    <button id="downloadBtn" class="btn-primary" type="button" disabled>
+      <span class="btn-icon" id="btnIcon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v12" />
+          <path d="m7 10 5 5 5-5" />
+          <path d="M5 20h14" />
+        </svg>
+      </span>
+      <span id="btnLabel">Baixar vídeo na tela</span>
+    </button>
+
+    <button id="copyCmdBtn" class="btn-secondary" type="button" hidden>
+      Copiar comando yt-dlp (HD / merge)
+    </button>
+
+    <div class="feedback" id="feedback" hidden></div>
+
+    <section class="settings">
+      <label class="toggle-row">
+        <span>Botão flutuante no vídeo</span>
+        <input type="checkbox" id="toggleFloating" checked />
+        <span class="slider"></span>
+      </label>
+
+      <label class="toggle-row">
+        <span>Perguntar onde salvar</span>
+        <input type="checkbox" id="toggleSaveAs" />
+        <span class="slider"></span>
+      </label>
+
+      <div class="select-row">
+        <label for="filenamePattern">Nome do arquivo</label>
+        <select id="filenamePattern">
+          <option value="user_code">autor_titulo_id</option>
+          <option value="date_user_code">data_autor_id</option>
+          <option value="shortcode">apenas_id</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="history">
+      <div class="history-head">
+        <span>Downloads recentes</span>
+        <button id="clearHistoryBtn" type="button" class="link-btn" hidden>Limpar</button>
+      </div>
+      <ul id="historyList" class="history-list">
+        <li class="history-empty">Nenhum download ainda.</li>
+      </ul>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
