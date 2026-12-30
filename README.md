@@ -12,7 +12,7 @@ Extensão para Google Chrome (Manifest V3) para baixar vídeos visíveis na sua 
 
 1. Abra o Google Chrome e acesse: `chrome://extensions`
 2. Ative o **Modo do desenvolvedor** (canto superior direito).
-3. Se for a primeira instalação: clique em **Carregar sem compactação** e selecione a pasta `insta-reels-downloader`.
+3. Se for a primeira instalação: clique em **Carregar sem compactação** e selecione a pasta `video-downloader-main`.
 4. Se já estava instalada: clique no ícone de **Recarregar** (seta circular) no cartão da extensão.
 5. Recarregue as abas abertas do Instagram, X.com ou YouTube com `F5`.
 
